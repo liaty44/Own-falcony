@@ -1,5 +1,0 @@
-__pycache__/
-*.py[cod]
-falcony_data.db
-.env
-.venv/
